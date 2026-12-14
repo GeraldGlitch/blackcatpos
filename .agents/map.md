@@ -51,16 +51,19 @@ Ventas | Gastos | Inventario | Clientes | Proveedores | Empleados | Reportes | C
 4. **Carga Manual Datos** $60 - Captura manual sin inventario digital
 
 ### Otros servicios opcionales (`#optional-services`)
-- Presenta Online Marketplace (USD 10/mes), Control remoto en beta (USD 5/mes) y Bulk DB Manager (USD 3/mes).
+- Presenta Online Marketplace (USD 10/mes), Control remoto (USD 5/mes) y Bulk DB Manager (USD 3/mes).
 - Enlace al catálogo de complementos de BlackCatCloud.
 
 ### Tutorial (`#tutorial`)
 - Video YouTube embebido (primeros pasos y setup inicial)
 - Video ID: `52_GPI-v_8w`
 
+### Preguntas frecuentes (`#faq`)
+- La primera respuesta aclara que los servicios de instalación y capacitación y los complementos son opcionales y tienen precio.
+
 ### Screenshots
-- Dashboard principal (`main-dashboard.png`)
-- Pantalla login (`login.png`)
+- Dashboard principal (`images/manual-dashboard.webp`), extraído del manual de usuario.
+- Pantalla login (`images/manual-login.webp`), extraída del manual de usuario.
 
 ### Download
 CTA final → redirección a itch.io

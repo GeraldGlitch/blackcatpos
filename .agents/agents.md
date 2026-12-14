@@ -29,6 +29,8 @@ Landing page estática para promocionar BlackCatPOS, un sistema POS de escritori
 │   ├── login.png
 │   ├── logos.png
 │   ├── main-dashboard.png
+│   ├── manual-dashboard.webp # Captura del dashboard extraída del manual
+│   ├── manual-login.webp     # Captura del login extraída del manual
 │   ├── rebranding.webp      # Banner histórico PoopPOS → BlackCatPOS
 │   └── icon*.png            # Iconos de los 9 módulos
 └── .agents/
