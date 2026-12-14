@@ -29,7 +29,7 @@ Landing page estática para promocionar BlackCatPOS, un sistema POS de escritori
 │   ├── login.png
 │   ├── logos.png
 │   ├── main-dashboard.png
-│   ├── rebranding.png       # Banner PoopPOS → BlackCatPOS (v1.0.9)
+│   ├── rebranding.webp      # Banner histórico PoopPOS → BlackCatPOS
 │   └── icon*.png            # Iconos de los 9 módulos
 └── .agents/
     ├── gg.md           # Reglas dev
@@ -40,6 +40,7 @@ Landing page estática para promocionar BlackCatPOS, un sistema POS de escritori
 
 ## Enlaces externos
 - **Descarga app**: `https://geraldglitch.itch.io/pooppos`
+- **BlackCatCloud**: `https://blackcatcloud.geraldb1996.com/`
 - **Tutorial YouTube**: `https://www.youtube.com/embed/52_GPI-v_8w` (primeros pasos y setup inicial)
 
 ## Notas

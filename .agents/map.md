@@ -6,10 +6,11 @@ Single page scrollable (landing page)
 ## Flujo de navegación
 ```
 Hero (#hero)
-  ├── Rebranding (#rebranding)
   ├── Características (#features)
   ├── Módulos (#modules)
+  ├── BlackCatCloud (#blackcatcloud)
   ├── Servicios (#services)
+  ├── Otros servicios opcionales (#optional-services)
   ├── Tutorial (#tutorial)
   ├── Capturas (#screenshots)
    └── Descarga (#download)
@@ -27,11 +28,10 @@ Footer → terminos.html (Términos de Uso) + privacidad.html (Política de Priv
 - Enlace al devlog (itch.io) debajo del mensaje de versión
 - CTAs: Descargar, Ver características
 
-### Rebranding (`#rebranding`)
-- Banner `images/rebranding.png` (1612x618, claro) en tarjeta crema `bg-[#fdf3e3]` con borde naranja
-- Anuncia cambio de nombre PoopPOS → BlackCatPOS para v1.0.9: mismas funciones, nueva identidad
-- Título con "PoopPOS" tachado (`line-through`) + "BlackCatPOS" en gradient-text
-- CTA "Descargar v1.0.9" → itch.io
+### BlackCatCloud (`#blackcatcloud`)
+- Presenta el portal de consulta de ventas y gastos del negocio.
+- Explica que el portal es de solo lectura y no permite modificar la información.
+- Botón "Crea tu cuenta aquí" → `https://blackcatcloud.geraldb1996.com/`.
 
 ### Features (6 cards)
 1. **100% Gratis** - Sin cargos ocultos
@@ -49,6 +49,10 @@ Ventas | Gastos | Inventario | Clientes | Proveedores | Empleados | Reportes | C
 2. **Capacitación Personal** $30 - Sesión entrenamiento equipo
 3. **Importación en Lote** $10 - Migración datos Excel/CSV
 4. **Carga Manual Datos** $60 - Captura manual sin inventario digital
+
+### Otros servicios opcionales (`#optional-services`)
+- Presenta Online Marketplace (USD 10/mes), Control remoto en beta (USD 5/mes) y Bulk DB Manager (USD 3/mes).
+- Enlace al catálogo de complementos de BlackCatCloud.
 
 ### Tutorial (`#tutorial`)
 - Video YouTube embebido (primeros pasos y setup inicial)
