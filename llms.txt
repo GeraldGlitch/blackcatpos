@@ -6,7 +6,7 @@ Sitio oficial: https://blackcatpos.geraldb1996.com
 
 ## Producto
 - [Descarga gratuita en itch.io](https://geraldglitch.itch.io/pooppos): instaladores para Windows y Linux.
-- [Guía de usuario (PDF, v1.1.16, español)](https://blackcatpos.geraldb1996.com/Guia_Usuario_BlackCatPOS.pdf): documentación completa: instalación, configuración inicial, módulos, impresión, impuestos, empleados y más.
+- [Guía de usuario (PDF, v1.2.12, español)](https://blackcatpos.geraldb1996.com/Guia_Usuario_BlackCatPOS.pdf): documentación completa: instalación, configuración inicial, módulos, ventas a crédito, Marketplace, impresión, impuestos, usuarios y más.
 
 ## Módulos
 - **Ventas**: procesa ventas en las monedas configuradas, con venta rápida para clientes no registrados.

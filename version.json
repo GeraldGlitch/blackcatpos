@@ -1,5 +1,5 @@
 {
-  "version": 11,
-  "title": "Nueva Actualización disponible - v 1.0.8",
-  "message": "UPDATE - Proud to deliver version (1.0.8) \n\n-Bugs de impresión corregidos ESC/POS \n-Mejora en aplicación y configuración de impuestos y recargos \n-Shift clock para marcar entrada y salida por empleados\nReportes automáticos por email"
+  "version": 12,
+  "title": "Nueva Actualización disponible - v 1.2.12",
+  "message": "UPDATE - Proud to deliver version (1.2.12) \n\n-Ventas a crédito con abonos hasta saldar la deuda \n-Marketplace: recibe pedidos de tu tienda en línea \n-Descuentos manuales en ventas \n-Eliminar gastos y corregir fecha con motivo \n-BlackCat Cloud con Control Remoto y Mantenimiento"
 }
