@@ -28,6 +28,7 @@ Landing page estática para promocionar BlackCatPOS, un sistema POS de escritori
 ├── images/
 │   ├── login.png
 │   ├── logos.png
+│   ├── og-blackcatpos.jpg   # Imagen Open Graph / X (1200x630)
 │   ├── main-dashboard.png
 │   ├── manual-dashboard.webp # Captura del dashboard extraída del manual
 │   ├── manual-login.webp     # Captura del login extraída del manual
